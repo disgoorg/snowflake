@@ -7,7 +7,7 @@
 
 # snowflake
 
-snowflake is a golang library for parsing [snowflake IDs](https://docs.snowflake.com) from discord.
+snowflake is a golang library for parsing [snowflake IDs](https://docs.discord.com/developers/reference#snowflakes) from discord.
 This package provides a custom `snowflake.ID` type which has various utility methods for parsing discord snowflakes.
 
 ### Installing
